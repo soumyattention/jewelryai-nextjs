@@ -34,7 +34,7 @@ const VIDEO_PRELOAD_RADIUS = 2
 const getFastVideoUrl = (videoUrl: string) =>
   videoUrl.replace(
     "/video/upload/f_auto,q_auto/",
-    "/video/upload/f_auto,q_auto:eco,vc_auto,c_limit,w_500/",
+    "/video/upload/f_mp4,q_auto:eco,vc_h264,w_500/",
   )
 
 const getFirstFramePosterUrl = (videoUrl: string) =>
@@ -143,7 +143,6 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
         })
       } else {
         video.pause()
-        video.currentTime = 0
       }
     })
   }, [currentIndex])
@@ -264,9 +263,11 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
                     loop
                     muted
                     playsInline
-                    preload="auto"
+                    preload={isCurrent ? "auto" : "metadata"}
                     aria-label={item.alt}
-                    className="absolute inset-0 w-full h-full object-cover"
+                    className={`absolute inset-0 w-full h-full object-cover transition-all duration-500 ${
+                      isCurrent && isVideoLoading ? "blur-md scale-105" : "blur-0 scale-100"
+                    }`}
                     poster={getFirstFramePosterUrl(item.videoUrl)}
                     onPlaying={() => {
                       if (isCurrent) setIsVideoLoading(false)
