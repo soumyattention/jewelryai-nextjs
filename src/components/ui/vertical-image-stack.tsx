@@ -34,23 +34,28 @@ const VIDEO_PRELOAD_RADIUS = 2
 const getFastVideoUrl = (videoUrl: string) =>
   videoUrl.replace(
     "/video/upload/f_auto,q_auto/",
-    "/video/upload/f_auto,q_auto:eco,vc_auto,c_limit,w_720/",
+    "/video/upload/f_auto,q_auto:eco,vc_auto,c_limit,w_500/",
   )
 
 const getFirstFramePosterUrl = (videoUrl: string) =>
   videoUrl
     .replace(
       "/video/upload/f_auto,q_auto/",
-      "/video/upload/f_jpg,q_auto,so_0,c_limit,w_720/",
+      "/video/upload/f_jpg,q_auto,so_0,c_limit,w_500/",
     )
-    .replace(/\.mp4$/, ".jpg")
+    .replace(/\.(mp4|mov|webm|ogg|avi|mkv)$/i, ".jpg")
 
 export function VerticalImageStack({ items }: VerticalImageStackProps) {
   const [currentIndex, setCurrentIndex] = useState(0)
+  const [isVideoLoading, setIsVideoLoading] = useState(true)
   const lastNavigationTime = useRef(0)
   const preloadedVideos = useRef(new Map<string, HTMLVideoElement>())
   const stackRef = useRef<HTMLDivElement>(null)
   const navigationCooldown = 400
+
+  useEffect(() => {
+    setIsVideoLoading(true)
+  }, [currentIndex])
 
   const navigate = useCallback(
     (newDirection: number) => {
@@ -263,6 +268,15 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
                     aria-label={item.alt}
                     className="absolute inset-0 w-full h-full object-cover"
                     poster={getFirstFramePosterUrl(item.videoUrl)}
+                    onPlaying={() => {
+                      if (isCurrent) setIsVideoLoading(false)
+                    }}
+                    onWaiting={() => {
+                      if (isCurrent) setIsVideoLoading(true)
+                    }}
+                    onCanPlay={() => {
+                      if (isCurrent) setIsVideoLoading(false)
+                    }}
                   />
                 ) : (
                   <Image
@@ -274,6 +288,16 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
                     priority={isCurrent}
                     unoptimized
                   />
+                )}
+
+                {/* Loader Overlay */}
+                {item.videoUrl && isCurrent && isVideoLoading && (
+                  <div className="absolute inset-0 z-[3] flex flex-col items-center justify-center bg-black/40 backdrop-blur-md rounded-3xl transition-opacity duration-300 pointer-events-none">
+                    <div className="flex flex-col items-center gap-3">
+                      <div className="h-10 w-10 animate-spin rounded-full border-4 border-white/20 border-t-white" />
+                      <span className="text-xs font-semibold tracking-wider text-white/80 uppercase">Loading...</span>
+                    </div>
+                  </div>
                 )}
 
                 {/* Play icon badge for video cards when NOT active */}

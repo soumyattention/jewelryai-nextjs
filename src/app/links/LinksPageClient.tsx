@@ -10,6 +10,28 @@ import { Sparkles } from "lucide-react";
 const portfolioItems: PortfolioItem[] = [
   {
     id: 1,
+    thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010913/0702_sjoije.jpg",
+    videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010913/0702_sjoije.mp4",
+    alt: "Almas Jewelry Beirut",
+    href: "https://www.instagram.com/almas_jewelry/",
+    client: "almas_jewelry",
+    jewelerName: "Almas Jewelry",
+    caption: "Luxury jewelry brand based in Beirut...",
+    followersCount: "80K",
+  },
+  {
+    id: 2,
+    thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010879/almas_video1_uzct6w.jpg",
+    videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010879/almas_video1_uzct6w.mp4",
+    alt: "Almas Jewelry Beirut Collection",
+    href: "https://www.instagram.com/almas_jewelry/",
+    client: "almas_jewelry",
+    jewelerName: "Almas Jewelry",
+    caption: "Luxury jewelry brand based in Beirut...",
+    followersCount: "80K",
+  },
+  {
+    id: 3,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597438/ck-1_ysnohh.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597438/ck-1_ysnohh.mp4",
     alt: "Charles Krypell Signature Basket Weave bracelet",
@@ -20,7 +42,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "145K",
   },
   {
-    id: 2,
+    id: 4,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1769068573/su_vid-1_wmwjf2.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1769068573/su_vid-1_wmwjf2.mp4",
     alt: "Elgrissy Diamonds Wedding Jewelry",
@@ -31,7 +53,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "8.2K",
   },
   {
-    id: 3,
+    id: 5,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773561965/ck-2_ae9bmm.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773561965/ck-2_ae9bmm.mp4",
     alt: "Charles Krypell Frame Ring",
@@ -42,7 +64,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "145K",
   },
   {
-    id: 4,
+    id: 6,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812852/var2_bgp4vn.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812852/var2_bgp4vn.mp4",
     alt: "Charles Krypell Jewelry AI portfolio video",
@@ -53,7 +75,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "145K",
   },
   {
-    id: 5,
+    id: 7,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812437/mdr-video_xdj3hi.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812437/mdr-video_xdj3hi.mp4",
     alt: "Miss Diamond Ring JewelryAI creative concept",
@@ -64,7 +86,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "520K",
   },
   {
-    id: 6,
+    id: 8,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812927/s6-2_xm9bfv.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812927/s6-2_xm9bfv.mp4",
     alt: "Charles Krypell JewelryAI portfolio video",
@@ -75,7 +97,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "145K",
   },
   {
-    id: 7,
+    id: 9,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812402/fab-1_ooromf.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812402/fab-1_ooromf.mp4",
     alt: "Waltz Diamonds JewelryAI portfolio video",
@@ -86,7 +108,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "11K",
   },
   {
-    id: 8,
+    id: 10,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812522/noor-1_zvw2cb.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812522/noor-1_zvw2cb.mp4",
     alt: "Al Mahmood Pearls JewelryAI portfolio video",
@@ -97,7 +119,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "51K",
   },
   {
-    id: 9,
+    id: 11,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812579/faberge_fqq7bg.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812579/faberge_fqq7bg.mp4",
     alt: "Faberge JewelryAI portfolio video",
@@ -108,7 +130,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "307K",
   },
   {
-    id: 10,
+    id: 12,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567445/usda_lglsby.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567445/usda_lglsby.mp4",
     alt: "House of Diamonds Solitaire Bracelet",
@@ -119,7 +141,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "26K",
   },
   {
-    id: 11,
+    id: 13,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567511/o11_rdrogx.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567511/o11_rdrogx.mp4",
     alt: "Louiza Jewellery D-Color Diamond Pendant",
@@ -130,7 +152,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "16K",
   },
   {
-    id: 12,
+    id: 14,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597581/cube_n11q00.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597581/cube_n11q00.mp4",
     alt: "Hidden Space Aurel Ring",
@@ -141,7 +163,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "143K",
   },
   {
-    id: 13,
+    id: 15,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597570/rachel_vid_1_eruazc.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597570/rachel_vid_1_eruazc.mp4",
     alt: "The Honest Jeweler Spinner Ring",
@@ -152,7 +174,7 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "18K",
   },
   {
-    id: 14,
+    id: 16,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567559/earring_3_fkkxhm.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567559/earring_3_fkkxhm.mp4",
     alt: "House of Diamonds Earrings",
