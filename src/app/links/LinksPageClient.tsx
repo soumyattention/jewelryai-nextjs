@@ -8,6 +8,7 @@ import {
 import { Sparkles } from "lucide-react";
 
 const portfolioItems: PortfolioItem[] = [
+  // Video #1
   {
     id: 1,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597438/ck-1_ysnohh.jpg",
@@ -19,6 +20,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A true icon in 18K yellow gold, hand-set with diamonds, sapphires, and emeralds.",
     followersCount: "145K",
   },
+  // Video #2
   {
     id: 2,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1769068573/su_vid-1_wmwjf2.jpg",
@@ -30,6 +32,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Make your wedding day truly unforgettable with Elgrissy Diamonds!",
     followersCount: "8.2K",
   },
+  // Video #3
   {
     id: 3,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812852/var2_bgp4vn.jpg",
@@ -41,6 +44,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A dramatic JewelryAI creative concept for Charles Krypell's fine jewelry world.",
     followersCount: "145K",
   },
+  // Video #4
   {
     id: 4,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812437/mdr-video_xdj3hi.jpg",
@@ -52,6 +56,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "JewelryAI creative concepts made for a diamond ring audience at scale.",
     followersCount: "520K",
   },
+  // Video #5
   {
     id: 5,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812927/s6-2_xm9bfv.jpg",
@@ -63,6 +68,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Another cinematic JewelryAI concept for Charles Krypell's fine jewelry collection.",
     followersCount: "145K",
   },
+  // Video #6
   {
     id: 6,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812402/fab-1_ooromf.jpg",
@@ -74,6 +80,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Fine diamond jewelry presented through a polished JewelryAI editorial video.",
     followersCount: "11K",
   },
+  // Video #7
   {
     id: 7,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812522/noor-1_zvw2cb.jpg",
@@ -85,6 +92,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Pearl jewelry brought into a refined JewelryAI visual story.",
     followersCount: "51K",
   },
+  // Video #8
   {
     id: 8,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812579/faberge_fqq7bg.jpg",
@@ -96,6 +104,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A heritage jewelry house reimagined through a cinematic JewelryAI concept.",
     followersCount: "307K",
   },
+  // Video #9
   {
     id: 9,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567445/usda_lglsby.jpg",
@@ -107,6 +116,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "14.09 carats of natural diamonds. Don't miss out on seeing this sparkle!",
     followersCount: "26K",
   },
+  // Video #10
   {
     id: 10,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010913/0702_sjoije.jpg",
@@ -118,6 +128,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Luxury jewelry brand based in Beirut...",
     followersCount: "80K",
   },
+  // Video #11
   {
     id: 11,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773561965/ck-2_ae9bmm.jpg",
@@ -129,6 +140,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Emerald-cut diamond dramatically framed by hand-cut, channel-set baguettes.",
     followersCount: "145K",
   },
+  // Video #12
   {
     id: 12,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087812/Pink_bracelet_and_ring_10_00pm_zvjajq.jpg",
@@ -140,6 +152,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A multi-brand fine jewelry store with roots of Arts&Gems history, featuring exclusive jewelry pieces",
     followersCount: "15K",
   },
+  // Video #13
   {
     id: 13,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567511/o11_rdrogx.jpg",
@@ -151,6 +164,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Dripping in quiet power. A 3.5 carat D-color diamond pendant set in sleek carbon fiber.",
     followersCount: "16K",
   },
+  // Video #14
   {
     id: 14,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087863/Sample_video_xpufue.jpg",
@@ -162,6 +176,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Luxury jewelry brand based in Beirut...",
     followersCount: "80K",
   },
+  // Video #15
   {
     id: 15,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597581/cube_n11q00.jpg",
@@ -173,6 +188,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A pear sapphire cut in deliberate angles, more structure than sentiment.",
     followersCount: "143K",
   },
+  // Video #16
   {
     id: 16,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597570/rachel_vid_1_eruazc.jpg",
@@ -184,6 +200,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "When life feels uncertain… what you carry matters.",
     followersCount: "18K",
   },
+  // Video #17
   {
     id: 17,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087783/lzx_glymyc.jpg",
@@ -195,6 +212,7 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Dripping in quiet power. Elegant Louiza Jewellery collection showcase.",
     followersCount: "16K",
   },
+  // Video #18
   {
     id: 18,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010879/almas_video1_uzct6w.jpg",
