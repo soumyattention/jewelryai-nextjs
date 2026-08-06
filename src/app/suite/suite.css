@@ -1,0 +1,88 @@
+/* jewelryai.app/suite — iOS-inspired design tokens.
+   Scoped to /suite only (imported from src/app/suite/layout.tsx) so the
+   marketing site's gold/editorial theme in globals.css is untouched. */
+
+:root {
+  --suite-bg: #f5f5f7;
+  --suite-surface: #ffffff;
+  --suite-surface-translucent: rgba(255, 255, 255, 0.72);
+  --suite-surface-elevated: rgba(255, 255, 255, 0.86);
+  --suite-border: rgba(0, 0, 0, 0.08);
+  --suite-border-strong: rgba(0, 0, 0, 0.12);
+
+  --suite-text-primary: rgba(0, 0, 0, 0.92);
+  --suite-text-secondary: rgba(0, 0, 0, 0.6);
+  --suite-text-tertiary: rgba(0, 0, 0, 0.38);
+
+  --suite-accent: #6c5ce7;
+  --suite-accent-hover: #5b4bd1;
+  --suite-accent-foreground: #ffffff;
+  --suite-accent-soft: rgba(108, 92, 231, 0.12);
+
+  --suite-success: #34c759;
+  --suite-danger: #ff3b30;
+
+  --suite-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04), 0 1px 1px rgba(0, 0, 0, 0.03);
+  --suite-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+  --suite-shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.12), 0 4px 16px rgba(0, 0, 0, 0.06);
+
+  --suite-radius-sm: 10px;
+  --suite-radius-md: 16px;
+  --suite-radius-lg: 22px;
+  --suite-radius-pill: 999px;
+
+  --suite-ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --suite-bg: #000000;
+    --suite-surface: #1c1c1e;
+    --suite-surface-translucent: rgba(28, 28, 30, 0.72);
+    --suite-surface-elevated: rgba(44, 44, 46, 0.86);
+    --suite-border: rgba(255, 255, 255, 0.08);
+    --suite-border-strong: rgba(255, 255, 255, 0.14);
+
+    --suite-text-primary: rgba(255, 255, 255, 0.92);
+    --suite-text-secondary: rgba(255, 255, 255, 0.6);
+    --suite-text-tertiary: rgba(255, 255, 255, 0.38);
+
+    --suite-accent: #8a7cf0;
+    --suite-accent-hover: #9d92f3;
+    --suite-accent-soft: rgba(138, 124, 240, 0.16);
+
+    --suite-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --suite-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+    --suite-shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.suite-root {
+  background: var(--suite-bg);
+  color: var(--suite-text-primary);
+  min-height: 100dvh;
+  font-feature-settings: 'ss01' 1, 'cv01' 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.suite-material {
+  background: var(--suite-surface-translucent);
+  backdrop-filter: blur(20px) saturate(1.8);
+  -webkit-backdrop-filter: blur(20px) saturate(1.8);
+  border: 1px solid var(--suite-border);
+}
+
+.suite-card {
+  background: var(--suite-surface);
+  border: 1px solid var(--suite-border);
+  border-radius: var(--suite-radius-lg);
+  box-shadow: var(--suite-shadow-sm);
+}
+
+.suite-scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.suite-scrollbar-none::-webkit-scrollbar {
+  display: none;
+}

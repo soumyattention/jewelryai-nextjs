@@ -23,6 +23,8 @@ export interface PortfolioItem {
   jewelerName?: string
   /** Followers count of the Instagram account */
   followersCount?: string
+  /** Card aspect ratio — 'horizontal' (16:9 landscape) or 'vertical' (9:16 portrait) */
+  aspectRatio?: "horizontal" | "vertical"
 }
 
 interface VerticalImageStackProps {
@@ -31,19 +33,31 @@ interface VerticalImageStackProps {
 
 const VIDEO_PRELOAD_RADIUS = 2
 
-const getFastVideoUrl = (videoUrl: string) =>
-  videoUrl.replace(
-    "/video/upload/f_auto,q_auto/",
-    "/video/upload/f_mp4,q_auto:eco,vc_h264,w_500/",
-  )
-
-const getFirstFramePosterUrl = (videoUrl: string) =>
-  videoUrl
-    .replace(
+const getFastVideoUrl = (videoUrl: string) => {
+  if (videoUrl.includes("/video/upload/f_auto,q_auto/")) {
+    return videoUrl.replace(
       "/video/upload/f_auto,q_auto/",
-      "/video/upload/f_jpg,q_auto,so_0,c_limit,w_500/",
+      "/video/upload/f_mp4,q_auto:eco,vc_h264,w_800/",
     )
-    .replace(/\.(mp4|mov|webm|ogg|avi|mkv)$/i, ".jpg")
+  }
+  return videoUrl.replace(
+    "/video/upload/",
+    "/video/upload/f_mp4,q_auto:eco,vc_h264,w_800/",
+  )
+}
+
+const getFirstFramePosterUrl = (videoUrl: string) => {
+  if (videoUrl.includes("/video/upload/f_auto,q_auto/")) {
+    return videoUrl.replace(
+      "/video/upload/f_auto,q_auto/",
+      "/video/upload/f_jpg,q_auto,so_0,c_limit,w_800/",
+    )
+  }
+  return videoUrl.replace(
+    "/video/upload/",
+    "/video/upload/f_jpg,q_auto,so_0,c_limit,w_800/",
+  )
+}
 
 export function VerticalImageStack({ items }: VerticalImageStackProps) {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -229,9 +243,11 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
                 <div
                   role={isCurrent ? "link" : undefined}
                   tabIndex={isCurrent ? 0 : -1}
-                  className={`relative block h-[520px] w-[290px] overflow-hidden rounded-3xl bg-zinc-900 ring-1 ring-white/10 ${
-                    isCurrent ? "cursor-pointer" : ""
-                  }`}
+                  className={`relative block overflow-hidden rounded-3xl bg-zinc-900 ring-1 ring-white/10 ${
+                    item.aspectRatio === "horizontal"
+                      ? "h-[250px] sm:h-[280px] w-[90vw] max-w-[480px]"
+                      : "h-[520px] w-[290px]"
+                  } ${isCurrent ? "cursor-pointer" : ""}`}
                   style={{
                     boxShadow: isCurrent
                       ? "0 25px 50px -12px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.08)"
@@ -309,23 +325,45 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
                 )}
 
                 {/* Bottom gradient overlay + info */}
-                <div className="absolute inset-x-0 bottom-0 z-[2] bg-gradient-to-t from-black/90 via-black/50 to-transparent pt-24 pb-6 px-5 flex flex-col justify-end">
+                <div
+                  className={`absolute inset-x-0 bottom-0 z-[2] bg-gradient-to-t from-black/95 via-black/60 to-transparent flex flex-col justify-end ${
+                    item.aspectRatio === "horizontal"
+                      ? "pt-12 pb-4 px-4"
+                      : "pt-24 pb-6 px-5"
+                  }`}
+                >
                   
                   {item.jewelerName && (
-                    <h3 className="text-white font-bold text-[22px] mb-2 leading-tight">
+                    <h3
+                      className={`text-white font-bold leading-tight ${
+                        item.aspectRatio === "horizontal"
+                          ? "text-lg sm:text-xl mb-1"
+                          : "text-[22px] mb-2"
+                      }`}
+                    >
                       {item.jewelerName}
                     </h3>
                   )}
 
                   {item.followersCount && (
-                    <p className="text-zinc-300 text-sm font-medium mb-3 flex items-center gap-2">
+                    <p
+                      className={`text-zinc-300 text-sm font-medium flex items-center gap-2 ${
+                        item.aspectRatio === "horizontal" ? "mb-1" : "mb-3"
+                      }`}
+                    >
                       <Instagram className="w-4 h-4 text-white/70" />
                       {item.followersCount} Followers
                     </p>
                   )}
 
                   {item.caption && (
-                    <p className="text-white/80 text-[14px] font-medium leading-relaxed truncate mb-5">
+                    <p
+                      className={`text-white/80 font-medium leading-relaxed truncate ${
+                        item.aspectRatio === "horizontal"
+                          ? "text-xs mb-3"
+                          : "text-[14px] mb-5"
+                      }`}
+                    >
                       {item.caption}
                     </p>
                   )}
@@ -336,7 +374,7 @@ export function VerticalImageStack({ items }: VerticalImageStackProps) {
                       href={item.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur-md border border-white/20 px-4 py-2 text-xs font-semibold text-white hover:bg-white/25 transition-colors"
+                      className="inline-flex items-center justify-center gap-2 rounded-full bg-white/15 backdrop-blur-md border border-white/20 px-4 py-2 text-xs font-semibold text-white hover:bg-white/25 transition-colors self-start"
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: 0.2 }}
