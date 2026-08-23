@@ -44,9 +44,22 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A dramatic JewelryAI creative concept for Charles Krypell's fine jewelry world.",
     followersCount: "145K",
   },
-  // Video #4
+  // Video #4 (Confidential Project - Horizontal)
   {
     id: 4,
+    thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_jpg,q_auto,so_0,c_limit,w_800/v1787462596/fab21_i1blgi.mov",
+    videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1787462596/fab21_i1blgi.mov",
+    alt: "Confidential Project website banner video featuring bestseller collections",
+    href: "https://www.instagram.com/yusrattention/",
+    client: "yusrattention",
+    jewelerName: "Confidential Project",
+    caption: "A website banner video featuring bestseller collections...",
+    followersCount: "1.1M",
+    aspectRatio: "horizontal",
+  },
+  // Video #5
+  {
+    id: 5,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812437/mdr-video_xdj3hi.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812437/mdr-video_xdj3hi.mp4",
     alt: "Miss Diamond Ring JewelryAI creative concept",
@@ -56,9 +69,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "JewelryAI creative concepts made for a diamond ring audience at scale.",
     followersCount: "520K",
   },
-  // Video #5
+  // Video #6
   {
-    id: 5,
+    id: 6,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812927/s6-2_xm9bfv.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812927/s6-2_xm9bfv.mp4",
     alt: "Charles Krypell JewelryAI portfolio video",
@@ -68,9 +81,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Another cinematic JewelryAI concept for Charles Krypell's fine jewelry collection.",
     followersCount: "145K",
   },
-  // Video #6
+  // Video #7
   {
-    id: 6,
+    id: 7,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812402/fab-1_ooromf.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812402/fab-1_ooromf.mp4",
     alt: "Waltz Diamonds JewelryAI portfolio video",
@@ -80,9 +93,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Fine diamond jewelry presented through a polished JewelryAI editorial video.",
     followersCount: "11K",
   },
-  // Video #7
+  // Video #8
   {
-    id: 7,
+    id: 8,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812522/noor-1_zvw2cb.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812522/noor-1_zvw2cb.mp4",
     alt: "Al Mahmood Pearls JewelryAI portfolio video",
@@ -92,9 +105,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Pearl jewelry brought into a refined JewelryAI visual story.",
     followersCount: "51K",
   },
-  // Video #8
+  // Video #9
   {
-    id: 8,
+    id: 9,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812579/faberge_fqq7bg.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1778812579/faberge_fqq7bg.mp4",
     alt: "Faberge JewelryAI portfolio video",
@@ -104,9 +117,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A heritage jewelry house reimagined through a cinematic JewelryAI concept.",
     followersCount: "307K",
   },
-  // Video #9
+  // Video #10
   {
-    id: 9,
+    id: 10,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567445/usda_lglsby.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567445/usda_lglsby.mp4",
     alt: "House of Diamonds Solitaire Bracelet",
@@ -116,9 +129,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "14.09 carats of natural diamonds. Don't miss out on seeing this sparkle!",
     followersCount: "26K",
   },
-  // Video #10
+  // Video #11
   {
-    id: 10,
+    id: 11,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010913/0702_sjoije.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010913/0702_sjoije.mp4",
     alt: "Almas Jewelry Beirut",
@@ -128,9 +141,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Luxury jewelry brand based in Beirut...",
     followersCount: "80K",
   },
-  // Video #11 (Salsa - Roberto Bravo - Horizontal)
+  // Video #12 (Salsa - Roberto Bravo - Horizontal)
   {
-    id: 11,
+    id: 12,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_jpg,q_auto,so_0,c_limit,w_800/v1786031199/salsa_cmojit.mov",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1786031199/salsa_cmojit.mov",
     alt: "Roberto Bravo Fine Jewelry AI horizontal video",
@@ -141,9 +154,9 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "170K",
     aspectRatio: "horizontal",
   },
-  // Video #12
+  // Video #13
   {
-    id: 12,
+    id: 13,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773561965/ck-2_ae9bmm.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773561965/ck-2_ae9bmm.mp4",
     alt: "Charles Krypell Frame Ring",
@@ -153,9 +166,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Emerald-cut diamond dramatically framed by hand-cut, channel-set baguettes.",
     followersCount: "145K",
   },
-  // Video #13
+  // Video #14
   {
-    id: 13,
+    id: 14,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087812/Pink_bracelet_and_ring_10_00pm_zvjajq.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087812/Pink_bracelet_and_ring_10_00pm_zvjajq.mp4",
     alt: "Gema Jewelry Pink Bracelet and Ring",
@@ -165,9 +178,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A multi-brand fine jewelry store with roots of Arts&Gems history, featuring exclusive jewelry pieces",
     followersCount: "15K",
   },
-  // Video #14
+  // Video #15
   {
-    id: 14,
+    id: 15,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567511/o11_rdrogx.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1773567511/o11_rdrogx.mp4",
     alt: "Louiza Jewellery D-Color Diamond Pendant",
@@ -177,9 +190,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Dripping in quiet power. A 3.5 carat D-color diamond pendant set in sleek carbon fiber.",
     followersCount: "16K",
   },
-  // Video #15 (Hakan - Orrling Jewellery - Horizontal)
+  // Video #16 (Hakan - Orrling Jewellery - Horizontal)
   {
-    id: 15,
+    id: 16,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_jpg,q_auto,so_0,c_limit,w_800/v1786031297/hakan_cjhbzm.mov",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1786031297/hakan_cjhbzm.mov",
     alt: "Orrling Jewellery AI horizontal video",
@@ -190,9 +203,9 @@ const portfolioItems: PortfolioItem[] = [
     followersCount: "10K",
     aspectRatio: "horizontal",
   },
-  // Video #16
+  // Video #17
   {
-    id: 16,
+    id: 17,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087863/Sample_video_xpufue.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087863/Sample_video_xpufue.mp4",
     alt: "Almas Jewelry Collection piece",
@@ -202,9 +215,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Luxury jewelry brand based in Beirut...",
     followersCount: "80K",
   },
-  // Video #17
+  // Video #18
   {
-    id: 17,
+    id: 18,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597581/cube_n11q00.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597581/cube_n11q00.mp4",
     alt: "Hidden Space Aurel Ring",
@@ -214,9 +227,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "A pear sapphire cut in deliberate angles, more structure than sentiment.",
     followersCount: "143K",
   },
-  // Video #18
+  // Video #19
   {
-    id: 18,
+    id: 19,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597570/rachel_vid_1_eruazc.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1771597570/rachel_vid_1_eruazc.mp4",
     alt: "The Honest Jeweler Spinner Ring",
@@ -226,9 +239,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "When life feels uncertain… what you carry matters.",
     followersCount: "18K",
   },
-  // Video #19
+  // Video #20
   {
-    id: 19,
+    id: 20,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087783/lzx_glymyc.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783087783/lzx_glymyc.mp4",
     alt: "Louiza Jewellery collection showcase",
@@ -238,9 +251,9 @@ const portfolioItems: PortfolioItem[] = [
     caption: "Dripping in quiet power. Elegant Louiza Jewellery collection showcase.",
     followersCount: "16K",
   },
-  // Video #20
+  // Video #21
   {
-    id: 20,
+    id: 21,
     thumbnail: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010879/almas_video1_uzct6w.jpg",
     videoUrl: "https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto,q_auto/v1783010879/almas_video1_uzct6w.mp4",
     alt: "Almas Jewelry Beirut Collection",
