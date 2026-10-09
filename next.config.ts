@@ -41,6 +41,22 @@ const nextConfig: NextConfig = {
   // Production optimizations
   poweredByHeader: false,
 
+  // Temporary redirect /gallery to homepage while kept in codebase
+  async redirects() {
+    return [
+      {
+        source: '/gallery',
+        destination: '/',
+        permanent: false,
+      },
+      {
+        source: '/gallery/:path*',
+        destination: '/',
+        permanent: false,
+      },
+    ];
+  },
+
   // Strict mode for better error detection
   reactStrictMode: true,
 };

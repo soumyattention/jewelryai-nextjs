@@ -9,6 +9,15 @@ const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
 
+  const [hasDarkHero, setHasDarkHero] = useState(false);
+
+  useEffect(() => {
+    // Only invert header colors if a dark hero carousel element is mounted on the page
+    setHasDarkHero(Boolean(document.querySelector('.hero-carousel') || document.querySelector('[data-dark-hero]')));
+  }, [pathname]);
+
+  const onDark = pathname === '/' && !isScrolled && hasDarkHero;
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
@@ -49,8 +58,7 @@ const Header = () => {
 
   const navItems = [
     { name: 'Features', href: '#features' },
-    { name: 'How It Works', href: '#how-it-works' },
-    { name: 'Gallery', href: '/gallery' },
+    // { name: 'Gallery', href: '/gallery' },
     { name: 'Pricing', href: '#pricing' },
   ];
 
@@ -72,21 +80,8 @@ const Header = () => {
     }
   };
 
-  const handleCTAClick = (e: React.MouseEvent) => {
-    e.preventDefault();
-    
-    // If we're not on the homepage, navigate there first
-    if (pathname !== '/') {
-      window.location.href = '/#pricing';
-      return;
-    }
-    
-    // Smooth scroll to pricing section on homepage
-    const pricingElement = document.querySelector('#pricing');
-    if (pricingElement) {
-      pricingElement.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  /** Header CTA now opens a WhatsApp enquiry rather than scrolling to pricing. */
+  const ENQUIRY_URL = 'https://wa.me/447727727748';
 
   return (
     <header className={`fixed w-full top-0 z-50 transition-all duration-300 mobile-menu-container ${
@@ -101,7 +96,7 @@ const Header = () => {
             <div className="flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 bg-gradient-to-br from-amber-400 to-yellow-600 rounded-lg">
               <Gem className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
             </div>
-            <span className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900">Jewelry AI</span>
+            <span className={`text-lg sm:text-xl md:text-2xl font-bold transition-colors duration-300 ${onDark ? 'text-white' : 'text-gray-900'}`}>Jewelry AI</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -111,7 +106,7 @@ const Header = () => {
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200 py-2 px-1"
+                  className={`font-medium transition-colors duration-200 py-2 px-1 ${onDark ? 'text-white/85 hover:text-white' : 'text-gray-700 hover:text-gray-900'}`}
                   onClick={(e) => {
                     e.preventDefault();
                     handleNavClick(item.href);
@@ -123,7 +118,7 @@ const Header = () => {
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-gray-700 hover:text-gray-900 font-medium transition-colors duration-200 py-2 px-1"
+                  className={`font-medium transition-colors duration-200 py-2 px-1 ${onDark ? 'text-white/85 hover:text-white' : 'text-gray-700 hover:text-gray-900'}`}
                 >
                   {item.name}
                 </a>
@@ -133,13 +128,13 @@ const Header = () => {
 
           {/* Desktop CTA Button */}
           <div className="hidden lg:block">
-            <a 
-              href="#pricing"
+            <a
+              href={ENQUIRY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-gradient-to-r from-amber-500 to-yellow-600 text-white px-6 py-3 rounded-lg font-semibold hover:from-amber-600 hover:to-yellow-700 transform hover:scale-105 transition-all duration-200 shadow-lg hover:shadow-xl text-sm xl:text-base"
-              onClick={handleCTAClick}
             >
-              <span className="hidden xl:inline">Start Your AI Photoshoot</span>
-              <span className="xl:hidden">Get Started</span>
+              Enquire Availability
             </a>
           </div>
 
@@ -152,9 +147,9 @@ const Header = () => {
           >
             <div className="relative">
               {isMenuOpen ? (
-                <X className="w-6 h-6 text-gray-900 transition-transform duration-200" />
+                <X className={`w-6 h-6 transition-transform duration-200 ${onDark ? 'text-white' : 'text-gray-900'}`} />
               ) : (
-                <Menu className="w-6 h-6 text-gray-900 transition-transform duration-200" />
+                <Menu className={`w-6 h-6 transition-transform duration-200 ${onDark ? 'text-white' : 'text-gray-900'}`} />
               )}
             </div>
           </button>
@@ -203,16 +198,14 @@ const Header = () => {
 
               {/* Mobile CTA Button */}
               <div className="px-4 pt-6 pb-2">
-                <a 
-                  href="#pricing"
+                <a
+                  href={ENQUIRY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="block w-full bg-gradient-to-r from-amber-500 to-yellow-600 text-white px-6 py-4 rounded-xl font-semibold hover:from-amber-600 hover:to-yellow-700 transition-all duration-200 text-center text-lg shadow-lg touch-manipulation"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleCTAClick(e);
-                    setIsMenuOpen(false);
-                  }}
+                  onClick={() => setIsMenuOpen(false)}
                 >
-                  Start Your AI Photoshoot
+                  Enquire Availability
                 </a>
               </div>
             </nav>

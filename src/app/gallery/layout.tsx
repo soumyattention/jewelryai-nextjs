@@ -42,10 +42,13 @@ export const metadata: Metadata = {
   },
 };
 
+import { redirect } from 'next/navigation';
+
 export default function GalleryLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  redirect('/');
   return children;
 }
