@@ -108,7 +108,7 @@ const LOOKS: HeroCarouselItem[] = [
   {
     id: 'product-film', // replaces the original vv1_asbg7r clip
     title: 'Product\nFilm',
-    ...clip('1202_1_i4csad'),
+    ...clip('1202_1_i4csad', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['REALISM', 'TRUE TO LIFE'],
   },
@@ -136,21 +136,21 @@ const LOOKS: HeroCarouselItem[] = [
   {
     id: 'sauer', // vertical
     title: 'SAUER',
-    ...clip('GUIDANSE_uxcrox', { seconds: 10 }),
+    ...clip('GUIDANSE_uxcrox', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['CONCEPT', 'ART'],
   },
   {
     id: 'outdoor-editorial', // landscape
     title: 'Outdoor\nEditorial',
-    ...clip('1202_2_phx70m'),
+    ...clip('1202_2_phx70m', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['SLOW MOTION', 'SHOPIFY READY'],
   },
   {
     id: 'ai-creative', // vertical
     title: 'AI\nCreative',
-    ...clip('fab34_ljm7el'),
+    ...clip('fab34_ljm7el', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['TRUE STONE COLOUR'],
   },
