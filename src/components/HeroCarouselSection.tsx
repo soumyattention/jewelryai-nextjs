@@ -34,16 +34,19 @@ import { HeroCarousel, type HeroCarouselItem } from './ui/hero-carousel';
 // Poster and clip must also share one gravity, or the framing jumps the moment
 // playback starts.
 
+/** Cloudinary `du_N` keeps only the first N seconds of the clip (the poster is frame 0, so it is unaffected). */
+const TRIM = (seconds?: number) => (seconds ? `du_${seconds},` : '');
+
 /** Desktop and landscape tablets: the 16:9 cut. */
-const CLIP = (id: string, g: string) =>
-  `https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto:video,q_auto,c_fill,ar_16:9,${g},w_1920/${id}`;
+const CLIP = (id: string, g: string, seconds?: number) =>
+  `https://res.cloudinary.com/dc4ezu6y8/video/upload/${TRIM(seconds)}f_auto:video,q_auto,c_fill,ar_16:9,${g},w_1920/${id}`;
 
 const CLIP_POSTER = (id: string, g: string) =>
   `https://res.cloudinary.com/dc4ezu6y8/video/upload/so_0,c_fill,ar_16:9,${g},w_1280,q_auto,f_auto/${id}`;
 
 /** Phones and upright tablets: the 9:16 cut. */
-const CLIP_V = (id: string, g: string) =>
-  `https://res.cloudinary.com/dc4ezu6y8/video/upload/f_auto:video,q_auto,c_fill,ar_9:16,${g},w_1080/${id}`;
+const CLIP_V = (id: string, g: string, seconds?: number) =>
+  `https://res.cloudinary.com/dc4ezu6y8/video/upload/${TRIM(seconds)}f_auto:video,q_auto,c_fill,ar_9:16,${g},w_1080/${id}`;
 
 const CLIP_V_POSTER = (id: string, g: string) =>
   `https://res.cloudinary.com/dc4ezu6y8/video/upload/so_0,c_fill,ar_9:16,${g},w_720,q_auto,f_auto/${id}`;
@@ -52,6 +55,8 @@ const CLIP_V_POSTER = (id: string, g: string) =>
  * Spread into a slide to give it both cuts and both posters from one public id.
  * Adding a clip is: upload it in whatever orientation it was shot, then drop
  * `...clip('its_public_id')` into a slide.
+ *
+ * `seconds` trims the clip to its first N seconds, e.g. `clip('id', { seconds: 10 })`.
  *
  * `wide`/`tall` override the crop gravity on either cut for a subject that does
  * not sit centre-frame. Use `g_north`/`g_south`; `g_auto` is not an option, and
@@ -69,11 +74,15 @@ const CLIP_V_POSTER = (id: string, g: string) =>
  */
 const clip = (
   id: string,
-  { wide = 'g_center', tall = 'g_center' }: { wide?: string; tall?: string } = {}
+  {
+    wide = 'g_center',
+    tall = 'g_center',
+    seconds,
+  }: { wide?: string; tall?: string; seconds?: number } = {}
 ) => ({
-  video: CLIP(id, wide),
+  video: CLIP(id, wide, seconds),
   image: CLIP_POSTER(id, wide),
-  portrait: { video: CLIP_V(id, tall), image: CLIP_V_POSTER(id, tall) },
+  portrait: { video: CLIP_V(id, tall, seconds), image: CLIP_V_POSTER(id, tall) },
 });
 
 const CUE_SHADOW = '0 1px 2px rgba(0,0,0,0.55), 0 2px 20px rgba(0,0,0,0.45)';
@@ -90,18 +99,18 @@ const LOOKS: HeroCarouselItem[] = [
   // Orientation is noted only as a reminder of what each master is — `clip()`
   // derives both cuts either way.
   {
-    id: 'luxury-cinematic', // landscape
+    id: 'luxury-cinematic', // vertical (the former BVLGARI slide, retitled)
     title: 'Luxury\nCinematic',
-    ...clip('vv1_asbg7r'),
-    credit: 'MADE WITH JEWELRY AI.',
-    meta: ['REALISM', 'TRUE TO LIFE'],
-  },
-  {
-    id: 'bvlgari', // vertical
-    title: 'BVLGARI',
     ...clip('vv3_bvsnaw'),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['CREATIVITY', 'ART'],
+  },
+  {
+    id: 'luxury-cinematic-2', // replaces the original vv1_asbg7r clip
+    title: 'Luxury\nCinematic',
+    ...clip('1202_1_i4csad'),
+    credit: 'MADE WITH JEWELRY AI.',
+    meta: ['REALISM', 'TRUE TO LIFE'],
   },
   {
     id: 'lifestyle-editorial', // landscape
@@ -127,7 +136,7 @@ const LOOKS: HeroCarouselItem[] = [
   {
     id: 'sauer', // vertical
     title: 'SAUER',
-    ...clip('GUIDANSE_uxcrox'),
+    ...clip('GUIDANSE_uxcrox', { seconds: 10 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['CONCEPT', 'ART'],
   },
