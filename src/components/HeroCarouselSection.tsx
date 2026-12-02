@@ -107,7 +107,7 @@ const LOOKS: HeroCarouselItem[] = [
   },
   {
     id: 'product-film', // replaces the original vv1_asbg7r clip
-    title: 'Product\nFilm',
+    title: 'Product\nFilm-making',
     ...clip('1202_1_i4csad', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['REALISM', 'TRUE TO LIFE'],
@@ -134,15 +134,15 @@ const LOOKS: HeroCarouselItem[] = [
     meta: ['MACRO DETAIL', 'NO RETOUCH'],
   },
   {
-    id: 'sauer', // vertical
-    title: 'SAUER',
+    id: 'product-film-making', // vertical (was SAUER)
+    title: 'Product\nFilm-making',
     ...clip('GUIDANSE_uxcrox', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['CONCEPT', 'ART'],
   },
   {
-    id: 'outdoor-editorial', // landscape
-    title: 'Outdoor\nEditorial',
+    id: 'creative-concept', // landscape (was Outdoor Editorial)
+    title: 'Creative\nConcept',
     ...clip('1202_2_phx70m', { seconds: 7 }),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['SLOW MOTION', 'SHOPIFY READY'],
