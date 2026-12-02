@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI Jewelry Photography Pricing | Packages starting at $299',
-  description: 'AI jewelry photography & video packages: Starter $499 (5 photos + 1 video), Pro $1199 (30 photos + 5 videos), Elite $1999 (60 photos + 10 videos + free professional video). Also offering bulk image packages starting at $499 (50 photos). Save 80-90% vs traditional photography. Full commercial license included.',
+  description: 'AI jewelry photography & video packages: Starter $499 (5 photos + 1 video), Pro $1199 (20 photos + 3 videos), Elite $1999 (50 photos + 6 videos). Also offering bulk image packages starting at $499 (50 photos). Save 80-90% vs traditional photography. Full commercial license included.',
   keywords: 'AI jewelry photography pricing, AI editorial jewelry photo, AI jewelry model, AI Vogue editorial jewelry, put jewelry on AI model, AI model wearing jewelry, AI editorial necklace photo, AI editorial ring photo, AI editorial earring photo, virtual jewelry model, AI jewelry photography cost, jewelry photography packages, AI vs traditional photography cost',
   openGraph: {
     title: 'AI Jewelry Photography Pricing | Packages starting at $299',

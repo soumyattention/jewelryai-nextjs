@@ -57,14 +57,14 @@ const PricingChart = () => {
       category: "Content Deliverables",
       rows: [
         { name: "Jewelry Articles", values: { starter: "3", pro: "10", elite: "20", vid15: "-", vid30: "-", bulk50: "-", bulk100: "-" } },
-        { name: "AI Editorial Photos", values: { starter: "Up to 5", pro: "Up to 30", elite: "Up to 60", vid15: "-", vid30: "-", bulk50: "50", bulk100: "100" } },
+        { name: "AI Editorial Photos", values: { starter: "Up to 5", pro: "Up to 20", elite: "Up to 50", vid15: "-", vid30: "-", bulk50: "50", bulk100: "100" } },
         { name: "Cinematic Videos", values: { 
           starter: <div className="flex flex-col items-center"><span>1</span><span className="text-xs sm:text-sm text-gray-600 font-medium mt-1">(approx $499 per video)</span></div>, 
-          pro: <div className="flex flex-col items-center"><span>5</span><span className="text-xs sm:text-sm text-gray-600 font-medium mt-1">(approx $240 per video)</span></div>, 
-          elite: <div className="flex flex-col items-center"><span>10</span><span className="text-xs sm:text-sm text-gray-600 font-medium mt-1">(approx $182 per video)</span></div>, 
+          pro: <div className="flex flex-col items-center"><span>3</span><span className="text-xs sm:text-sm text-gray-600 font-medium mt-1">(approx $400 per video)</span></div>, 
+          elite: <div className="flex flex-col items-center"><span>6</span><span className="text-xs sm:text-sm text-gray-600 font-medium mt-1">(approx $333 per video)</span></div>, 
           vid15: "-", vid30: "-", bulk50: "-", bulk100: "-" 
         } },
-        { name: "Professional Video", values: { starter: "-", pro: "-", elite: "1 (Free)", vid15: "1 (15s)", vid30: "1 (30s)", bulk50: "-", bulk100: "-" } },
+        { name: "Professional Video", values: { starter: "-", pro: "-", elite: "-", vid15: "1 (15s)", vid30: "1 (30s)", bulk50: "-", bulk100: "-" } },
       ]
     },
     {

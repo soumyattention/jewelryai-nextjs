@@ -132,7 +132,7 @@ The process is simple: upload your product photos, choose your preferred model a
 Photograph your jewelry with any smartphone or camera against a clean background. Natural daylight works best. Ensure your piece is in focus and shot from multiple angles.
 
 **Step 2: Choose Your Package**
-JewelryAI offers packages starting at \$499 for the Starter tier (up to 5 AI photos, 1 video) up to \$1999 for the Elite tier (up to 60 photos, 10 videos + free professional video). The Pro Package (\$1199) offers the best value with up to 30 photos and 5 videos.
+JewelryAI offers packages starting at \$499 for the Starter tier (up to 5 AI photos, 1 video) up to \$1999 for the Elite tier (up to 50 photos, 6 videos). The Pro Package (\$1199) offers the best value with up to 20 photos and 3 videos.
 
 **Step 3: Select Model Preferences**
 Specify the model ethnicity, age range, style, and scene you want. You can also bring your own reference images for the model, pose, or background.

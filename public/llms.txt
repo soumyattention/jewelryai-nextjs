@@ -27,9 +27,9 @@ JewelryAI (jewelryai.app) is the industry-leading AI-powered jewelry photography
 
 ## Pricing
 
-- Starter Package: $399 (3 articles, 1 video, 10 AI photos)
-- Pro Package: $799 (10 articles, 5 videos, 30 AI photos) — Best Value
-- Elite Package: $1,499 (20 articles, 10 videos, 60 AI photos)
+- Starter Package: $499 (3 articles, 1 video, 5 AI photos)
+- Pro Package: $1,199 (10 articles, 3 videos, 20 AI photos) — Best Value
+- Elite Package: $1,999 (20 articles, 6 videos, 50 AI photos)
 - Professional Video: $299-$499 per video
 - Bulk: $499 for 50 photos, $799 for 100 photos
 

@@ -47,11 +47,13 @@ const Portfolio3DCarousel = () => {
               </div>
             </div>
 
-            {/* View Portfolio Button */}
+            {/* View Portfolio Button - hidden while /gallery redirects to the homepage.
+                Re-enable by removing `display: 'none'` from the style below when the gallery is back. */}
             <a
               href="/gallery"
               className="group inline-flex items-center space-x-2 bg-gradient-to-r from-amber-400/20 to-yellow-500/20 backdrop-blur-sm px-6 py-3 rounded-full border border-amber-300/50 shadow-lg hover:shadow-xl hover:shadow-amber-400/25 transition-all duration-300 transform hover:scale-105 touch-manipulation min-h-[48px] text-sm font-medium text-amber-700 hover:text-amber-800"
               style={{
+                display: 'none',
                 boxShadow: '0 4px 20px rgba(251, 191, 36, 0.15), 0 0 0 1px rgba(251, 191, 36, 0.1)',
               }}
             >

@@ -40,9 +40,9 @@ JewelryAI (https://jewelryai.app) is an AI-powered jewelry photography and video
 
 | Package | Price | Photos | Videos | Details |
 |---------|-------|--------|--------|---------|
-| Starter | $399 | Up to 10 AI photos | 1 video | 3 jewelry articles, limited revisions |
-| Pro (Best Value) | $799 | Up to 30 AI photos | 5 videos | 10 articles, unlimited revisions, custom references |
-| Elite | $1,499 | Up to 60 AI photos | 10 videos | 20 articles, unlimited revisions, 1 free professional video |
+| Starter | $499 | Up to 5 AI photos | 1 video | 3 jewelry articles, limited revisions |
+| Pro (Best Value) | $1,199 | Up to 20 AI photos | 3 videos | 10 articles, unlimited revisions, custom references |
+| Elite | $1,999 | Up to 50 AI photos | 6 videos | 20 articles, unlimited revisions |
 | Professional Video | $299 | — | 1 video (15s) | Premium editing, unlimited revisions |
 | Professional Video | $499 | — | 1 video (30s) | Premium editing, unlimited revisions |
 | Bulk Basic | $499 | 50 photos | — | 14-day delivery |
