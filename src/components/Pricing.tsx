@@ -283,7 +283,9 @@ const Pricing = () => {
         {/* 2. PROFESSIONAL SECTION - hidden for now. Data lives in `professionalPackages`; re-add a
             grid rendering <Card pkg={pkg} type="professional" /> to bring it back. */}
 
-        {/* 3. BULK SECTION (Red - Collapsible) */}
+        {/* 3. BULK SECTION ("Looking for Cheaper Options?") - hidden for now.
+            Remove the `false &&` wrapper below to bring it back. */}
+        {false && (
         <div className="max-w-4xl mx-auto mb-20">
            {/* Heading for Bulk Section */}
            <div className="text-center mb-6">
@@ -322,6 +324,7 @@ const Pricing = () => {
             </div>
           </div>
         </div>
+        )}
 
         {/* Compare All Button */}
         <div className="text-center mb-20">

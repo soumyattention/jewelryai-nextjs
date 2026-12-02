@@ -34,8 +34,9 @@ const Team = () => {
         { name: 'Blender 3D', color: 'purple' }
       ],
       social: {
-        instagram: 'https://www.instagram.com/soumya.attention/',
+        linkedin: 'https://www.linkedin.com/in/imsoumya423/',
         twitter: 'https://x.com/soumyattention'
+        // instagram: 'https://www.instagram.com/soumya.attention/',  // hidden for now
       }
     },
     {

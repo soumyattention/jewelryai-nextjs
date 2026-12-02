@@ -3,7 +3,6 @@ import { SchemaOrganization, SchemaFAQ, homepageFAQs } from '@/components/schema
 import Header from '@/components/Header';
 import HeroCarouselSection from '@/components/HeroCarouselSection';
 import WhyAI from '@/components/WhyAI';
-import Portfolio3DCarousel from '@/components/Portfolio3DCarousel';
 import Pricing from '@/components/Pricing';
 import FAQ from '@/components/FAQ';
 import Team from '@/components/Team';
@@ -89,7 +88,8 @@ export default function HomePage() {
       <Header />
       <HeroCarouselSection />
       <WhyAI />
-      <Portfolio3DCarousel />
+      {/* <Portfolio3DCarousel /> ("Experience Our Work in 3D") is hidden for now.
+          Re-add `import Portfolio3DCarousel from '@/components/Portfolio3DCarousel';` and this element to bring it back. */}
       <Pricing />
       <FAQ />
       <Team />
