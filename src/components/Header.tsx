@@ -9,14 +9,10 @@ const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
 
-  const [hasDarkHero, setHasDarkHero] = useState(false);
-
-  useEffect(() => {
-    // Only invert header colors if a dark hero carousel element is mounted on the page
-    setHasDarkHero(Boolean(document.querySelector('.hero-carousel') || document.querySelector('[data-dark-hero]')));
-  }, [pathname]);
-
-  const onDark = pathname === '/' && !isScrolled && hasDarkHero;
+  // The homepage hero is a full-bleed dark carousel that runs under this fixed
+  // header, so the transparent state has to invert its ink there. Every other
+  // page keeps a light background behind the header.
+  const onDark = pathname === '/' && !isScrolled;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -58,7 +54,7 @@ const Header = () => {
 
   const navItems = [
     { name: 'Features', href: '#features' },
-    // { name: 'Gallery', href: '/gallery' },
+    { name: 'Gallery', href: '/gallery' },
     { name: 'Pricing', href: '#pricing' },
   ];
 

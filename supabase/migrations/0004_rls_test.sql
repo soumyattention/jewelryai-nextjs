@@ -1,0 +1,55 @@
+-- Verifying tenant isolation by hand.
+--
+-- This migration creates nothing. It documents how to prove that RLS actually
+-- holds, because "we filter by jeweler_id in the query" is not a security
+-- boundary and should never be trusted as one.
+--
+-- ---------------------------------------------------------------------------
+-- 1. Two accounts, from the dashboard or the app: sign up as a@example.com and
+--    b@example.com, complete onboarding for both. Note each jeweler id:
+--
+--      select id, slug, user_id from jewelers order by created_at;
+--
+-- 2. Submit a lead to each jeweler's public form (/d/{slug}).
+--
+-- 3. Impersonate account A in the SQL editor. `set role authenticated` alone is
+--    not enough — auth.uid() reads the JWT claims, so set those too:
+--
+--      begin;
+--      select set_config(
+--        'request.jwt.claims',
+--        json_build_object('sub', '<A_USER_ID>', 'role', 'authenticated')::text,
+--        true
+--      );
+--      set local role authenticated;
+--
+--      select count(*) from leads;                  -- only A's leads
+--      select count(*) from form_configs;           -- only A's configs
+--      select count(*) from option_assets;          -- only A's assets
+--      select count(*) from jewelers;               -- exactly 1 row: A
+--      select * from leads where jeweler_id = '<B_JEWELER_ID>';  -- 0 rows
+--      update leads set status = 'closed_won'
+--        where jeweler_id = '<B_JEWELER_ID>';       -- UPDATE 0
+--      rollback;
+--
+--    Every one of those must return only A's data. If `select count(*) from
+--    leads` returns both accounts' leads, RLS is off on that table — stop and
+--    fix it before deploying.
+--
+-- 4. Confirm RLS is enabled everywhere it should be:
+--
+--      select relname, relrowsecurity
+--      from pg_class
+--      where relnamespace = 'public'::regnamespace
+--        and relkind = 'r'
+--      order by relname;
+--
+--    relrowsecurity must be true for every table listed.
+--
+-- 5. Confirm the browser cannot reach the service role. In the built app:
+--
+--      grep -r "SUPABASE_SERVICE_ROLE_KEY\|service_role" .next/static/
+--
+--    must print nothing. The anon key appearing there is expected and safe.
+-- ---------------------------------------------------------------------------
+select 1;

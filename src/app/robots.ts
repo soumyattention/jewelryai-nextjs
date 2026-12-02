@@ -28,7 +28,9 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/admin/'],
+        // /app is a signed-in dashboard, /embed is meant to live inside
+        // someone else's page. /d/ and /r/ are deliberately indexable.
+        disallow: ['/api/', '/admin/', '/app', '/onboarding', '/login', '/embed/'],
       },
     ],
     sitemap: 'https://jewelryai.app/sitemap.xml',

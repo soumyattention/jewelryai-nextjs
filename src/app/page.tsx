@@ -1,10 +1,8 @@
 import { Metadata } from 'next';
 import { SchemaOrganization, SchemaFAQ, homepageFAQs } from '@/components/schema';
 import Header from '@/components/Header';
-import Hero from '@/components/Hero';
-import Comparison from '@/components/Comparison';
-import CompetitiveComparison from '@/components/CompetitiveComparison';
-import HowItWorks from '@/components/HowItWorks';
+import HeroCarouselSection from '@/components/HeroCarouselSection';
+import WhyAI from '@/components/WhyAI';
 import Portfolio3DCarousel from '@/components/Portfolio3DCarousel';
 import Pricing from '@/components/Pricing';
 import FAQ from '@/components/FAQ';
@@ -91,10 +89,8 @@ export default function HomePage() {
       />
 
       <Header />
-      <Hero />
-      <Comparison />
-      <CompetitiveComparison />
-      <HowItWorks />
+      <HeroCarouselSection />
+      <WhyAI />
       <Portfolio3DCarousel />
       <Pricing />
       <FAQ />

@@ -10,6 +10,9 @@ const config: Config = {
     extend: {
       fontFamily: {
         'inter': ['Inter', 'sans-serif'],
+        // /ringbuilder (RingCraft)
+        'rb-display': ['var(--font-rb-display)', 'Cormorant Garamond', 'Georgia', 'serif'],
+        'rb-ui': ['var(--font-rb-ui)', 'Inter', 'system-ui', 'sans-serif'],
       },
       screens: {
         'xs': '475px',
@@ -26,6 +29,17 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        // /ringbuilder (RingCraft) palette — see src/app/ringbuilder/ringbuilder.css
+        rb: {
+          charcoal: '#1A1A1C',
+          ivory: '#F7F4EE',
+          // Resolved through a CSS var so a jeweler's accent colour can override
+          // it per page. Opacity modifiers do not work on var-based colours —
+          // use an opacity utility instead of rb-gold/50.
+          gold: 'var(--rb-gold, #B99860)',
+          taupe: '#8C8578',
+          line: '#E5E0D6',
+        },
         gold: {
           50: '#fefdf8',
           100: '#fef7cd',

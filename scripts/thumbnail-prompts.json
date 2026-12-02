@@ -1,0 +1,385 @@
+{
+  "generatedAt": "2026-08-22T16:28:02.146Z",
+  "note": "Save each generated image as the \"file\" path, 1:1, then convert to .webp.",
+  "count": 54,
+  "entries": [
+    {
+      "step": "shape",
+      "optionId": "round",
+      "label": "Round",
+      "file": "public/ringbuilder/options/shape/round.webp",
+      "prompt": "Macro product photograph of a loose round brilliant cut diamond viewed from directly above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "oval",
+      "label": "Oval",
+      "file": "public/ringbuilder/options/shape/oval.webp",
+      "prompt": "Macro product photograph of a loose oval cut diamond viewed from directly above, long axis vertical, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "cushion",
+      "label": "Cushion",
+      "file": "public/ringbuilder/options/shape/cushion.webp",
+      "prompt": "Macro product photograph of a loose cushion cut diamond with rounded corners viewed from directly above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "princess",
+      "label": "Princess",
+      "file": "public/ringbuilder/options/shape/princess.webp",
+      "prompt": "Macro product photograph of a loose princess cut square diamond with sharp corners viewed from directly above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "emerald",
+      "label": "Emerald",
+      "file": "public/ringbuilder/options/shape/emerald.webp",
+      "prompt": "Macro product photograph of a loose emerald cut rectangular step-cut diamond viewed from directly above, long axis vertical, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "pear",
+      "label": "Pear",
+      "file": "public/ringbuilder/options/shape/pear.webp",
+      "prompt": "Macro product photograph of a loose pear cut diamond viewed from directly above, point facing up, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "marquise",
+      "label": "Marquise",
+      "file": "public/ringbuilder/options/shape/marquise.webp",
+      "prompt": "Macro product photograph of a loose marquise cut diamond viewed from directly above, points top and bottom, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "radiant",
+      "label": "Radiant",
+      "file": "public/ringbuilder/options/shape/radiant.webp",
+      "prompt": "Macro product photograph of a loose radiant cut rectangular diamond with cropped corners viewed from directly above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "asscher",
+      "label": "Asscher",
+      "file": "public/ringbuilder/options/shape/asscher.webp",
+      "prompt": "Macro product photograph of a loose asscher cut square step-cut diamond viewed from directly above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shape",
+      "optionId": "heart",
+      "label": "Heart",
+      "file": "public/ringbuilder/options/shape/heart.webp",
+      "prompt": "Macro product photograph of a loose heart shaped diamond viewed from directly above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "stone-type",
+      "optionId": "natural_diamond",
+      "label": "Natural diamond",
+      "file": "public/ringbuilder/options/stone-type/natural_diamond.webp",
+      "prompt": "Macro product photograph of a colourless natural diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "stone-type",
+      "optionId": "lab_diamond",
+      "label": "Lab-grown diamond",
+      "file": "public/ringbuilder/options/stone-type/lab_diamond.webp",
+      "prompt": "Macro product photograph of a colourless lab-grown diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "stone-type",
+      "optionId": "moissanite",
+      "label": "Moissanite",
+      "file": "public/ringbuilder/options/stone-type/moissanite.webp",
+      "prompt": "Macro product photograph of a near-colourless moissanite gemstone with visible rainbow fire, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "stone-type",
+      "optionId": "blue_sapphire",
+      "label": "Blue sapphire",
+      "file": "public/ringbuilder/options/stone-type/blue_sapphire.webp",
+      "prompt": "Macro product photograph of a deep royal blue sapphire gemstone, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "stone-type",
+      "optionId": "ruby",
+      "label": "Ruby",
+      "file": "public/ringbuilder/options/stone-type/ruby.webp",
+      "prompt": "Macro product photograph of a rich red ruby gemstone, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "stone-type",
+      "optionId": "green_emerald",
+      "label": "Emerald",
+      "file": "public/ringbuilder/options/stone-type/green_emerald.webp",
+      "prompt": "Macro product photograph of a vivid green emerald gemstone, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "carat",
+      "optionId": "0_50",
+      "label": "0.50 ct",
+      "file": "public/ringbuilder/options/carat/0_50.webp",
+      "prompt": "0.50 carat round brilliant diamond ring worn on an elegant hand, fingers relaxed, macro photograph, identical hand and pose and framing across all sizes, neutral ivory background"
+    },
+    {
+      "step": "carat",
+      "optionId": "0_75",
+      "label": "0.75 ct",
+      "file": "public/ringbuilder/options/carat/0_75.webp",
+      "prompt": "0.75 carat round brilliant diamond ring worn on an elegant hand, fingers relaxed, macro photograph, identical hand and pose and framing across all sizes, neutral ivory background"
+    },
+    {
+      "step": "carat",
+      "optionId": "1_00",
+      "label": "1.00 ct",
+      "file": "public/ringbuilder/options/carat/1_00.webp",
+      "prompt": "1.00 carat round brilliant diamond ring worn on an elegant hand, fingers relaxed, macro photograph, identical hand and pose and framing across all sizes, neutral ivory background"
+    },
+    {
+      "step": "carat",
+      "optionId": "1_50",
+      "label": "1.50 ct",
+      "file": "public/ringbuilder/options/carat/1_50.webp",
+      "prompt": "1.50 carat round brilliant diamond ring worn on an elegant hand, fingers relaxed, macro photograph, identical hand and pose and framing across all sizes, neutral ivory background"
+    },
+    {
+      "step": "carat",
+      "optionId": "2_00",
+      "label": "2.00 ct",
+      "file": "public/ringbuilder/options/carat/2_00.webp",
+      "prompt": "2.00 carat round brilliant diamond ring worn on an elegant hand, fingers relaxed, macro photograph, identical hand and pose and framing across all sizes, neutral ivory background"
+    },
+    {
+      "step": "carat",
+      "optionId": "3_00",
+      "label": "3.00 ct",
+      "file": "public/ringbuilder/options/carat/3_00.webp",
+      "prompt": "3.00 carat round brilliant diamond ring worn on an elegant hand, fingers relaxed, macro photograph, identical hand and pose and framing across all sizes, neutral ivory background"
+    },
+    {
+      "step": "setting",
+      "optionId": "prong_4",
+      "label": "4-prong",
+      "file": "public/ringbuilder/options/setting/prong_4.webp",
+      "prompt": "Macro product photograph of a four-prong solitaire head holding a round diamond, seen at a three-quarter angle, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "prong_6",
+      "label": "6-prong",
+      "file": "public/ringbuilder/options/setting/prong_6.webp",
+      "prompt": "Macro product photograph of a six-prong solitaire head holding a round diamond, seen at a three-quarter angle, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "bezel",
+      "label": "Bezel",
+      "file": "public/ringbuilder/options/setting/bezel.webp",
+      "prompt": "Macro product photograph of a full bezel setting where a smooth metal rim wraps the entire edge of a round diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "half_bezel",
+      "label": "Half-bezel",
+      "file": "public/ringbuilder/options/setting/half_bezel.webp",
+      "prompt": "Macro product photograph of a half bezel setting with metal wrapping two sides of a round diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "cathedral",
+      "label": "Cathedral",
+      "file": "public/ringbuilder/options/setting/cathedral.webp",
+      "prompt": "Macro product photograph of a cathedral setting with arched shoulders rising to hold a round diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "basket",
+      "label": "Basket",
+      "file": "public/ringbuilder/options/setting/basket.webp",
+      "prompt": "Macro product photograph of an open basket setting head holding a round diamond, seen at a three-quarter angle, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "tension",
+      "label": "Tension",
+      "file": "public/ringbuilder/options/setting/tension.webp",
+      "prompt": "Macro product photograph of a tension setting where a round diamond appears suspended between two open ends of the band, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "setting",
+      "optionId": "vintage_filigree",
+      "label": "Vintage filigree",
+      "file": "public/ringbuilder/options/setting/vintage_filigree.webp",
+      "prompt": "Macro product photograph of a vintage filigree setting with scrollwork and milgrain detail holding a round diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "prong-style",
+      "optionId": "claw",
+      "label": "Claw",
+      "file": "public/ringbuilder/options/prong-style/claw.webp",
+      "prompt": "Macro product photograph of a close macro of pointed claw prongs gripping the edge of a diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "prong-style",
+      "optionId": "rounded",
+      "label": "Rounded",
+      "file": "public/ringbuilder/options/prong-style/rounded.webp",
+      "prompt": "Macro product photograph of a close macro of rounded dome-tipped prongs gripping the edge of a diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "prong-style",
+      "optionId": "flat",
+      "label": "Flat",
+      "file": "public/ringbuilder/options/prong-style/flat.webp",
+      "prompt": "Macro product photograph of a close macro of flat squared-off tab prongs gripping the edge of a diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "prong-style",
+      "optionId": "v_tip",
+      "label": "V-tip",
+      "file": "public/ringbuilder/options/prong-style/v_tip.webp",
+      "prompt": "Macro product photograph of a close macro of a V-tip prong protecting the point of a pear cut diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "prong-style",
+      "optionId": "double_claw",
+      "label": "Double claw",
+      "file": "public/ringbuilder/options/prong-style/double_claw.webp",
+      "prompt": "Macro product photograph of a close macro of paired double claw prongs gripping the edge of a diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "halo",
+      "optionId": "none",
+      "label": "None",
+      "file": "public/ringbuilder/options/halo/none.webp",
+      "prompt": "Macro product photograph of a solitaire diamond ring head with no surrounding accent stones, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "halo",
+      "optionId": "single",
+      "label": "Single halo",
+      "file": "public/ringbuilder/options/halo/single.webp",
+      "prompt": "Macro product photograph of a single halo of small pavé diamonds encircling a round centre diamond, seen from above, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "halo",
+      "optionId": "double",
+      "label": "Double halo",
+      "file": "public/ringbuilder/options/halo/double.webp",
+      "prompt": "Macro product photograph of a double halo of two concentric rows of small pavé diamonds around a round centre diamond, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "halo",
+      "optionId": "hidden",
+      "label": "Hidden halo",
+      "file": "public/ringbuilder/options/halo/hidden.webp",
+      "prompt": "Macro product photograph of a hidden halo of small diamonds set under the centre stone, photographed from the side so the halo is visible, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "plain",
+      "label": "Plain",
+      "file": "public/ringbuilder/options/shank/plain.webp",
+      "prompt": "Macro product photograph of a plain smooth metal ring band with no stones, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "pave",
+      "label": "Pavé",
+      "file": "public/ringbuilder/options/shank/pave.webp",
+      "prompt": "Macro product photograph of a ring band pavé set with a single row of small round diamonds along the top, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "micro_pave",
+      "label": "Micro-pavé",
+      "file": "public/ringbuilder/options/shank/micro_pave.webp",
+      "prompt": "Macro product photograph of a ring band micro-pavé set with very small tightly packed diamonds, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "channel",
+      "label": "Channel-set",
+      "file": "public/ringbuilder/options/shank/channel.webp",
+      "prompt": "Macro product photograph of a ring band with square diamonds channel set flush between two metal walls, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "twisted",
+      "label": "Twisted",
+      "file": "public/ringbuilder/options/shank/twisted.webp",
+      "prompt": "Macro product photograph of a ring band of two metal strands twisted around each other like rope, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "split",
+      "label": "Split shank",
+      "file": "public/ringbuilder/options/shank/split.webp",
+      "prompt": "Macro product photograph of a ring band that splits into two strands as it approaches the setting, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "knife_edge",
+      "label": "Knife-edge",
+      "file": "public/ringbuilder/options/shank/knife_edge.webp",
+      "prompt": "Macro product photograph of a ring band with a sharp knife-edge ridge running along its centre, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank",
+      "optionId": "three_stone",
+      "label": "Three-stone",
+      "file": "public/ringbuilder/options/shank/three_stone.webp",
+      "prompt": "Macro product photograph of a three stone ring band with a tapered baguette diamond on each side of the centre stone, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank-width",
+      "optionId": "thin",
+      "label": "Thin",
+      "file": "public/ringbuilder/options/shank-width/thin.webp",
+      "prompt": "Macro product photograph of a very slim 1.6mm wide plain metal ring band, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank-width",
+      "optionId": "standard",
+      "label": "Standard",
+      "file": "public/ringbuilder/options/shank-width/standard.webp",
+      "prompt": "Macro product photograph of a standard 2mm wide plain metal ring band, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "shank-width",
+      "optionId": "bold",
+      "label": "Bold",
+      "file": "public/ringbuilder/options/shank-width/bold.webp",
+      "prompt": "Macro product photograph of a broad 2.8mm wide plain metal ring band, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "finish",
+      "optionId": "polished",
+      "label": "Polished",
+      "file": "public/ringbuilder/options/finish/polished.webp",
+      "prompt": "Macro product photograph of a mirror-polished metal ring band surface, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "finish",
+      "optionId": "matte",
+      "label": "Matte",
+      "file": "public/ringbuilder/options/finish/matte.webp",
+      "prompt": "Macro product photograph of a matte non-reflective metal ring band surface, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "finish",
+      "optionId": "brushed",
+      "label": "Brushed",
+      "file": "public/ringbuilder/options/finish/brushed.webp",
+      "prompt": "Macro product photograph of a brushed satin metal ring band surface with fine parallel grain lines, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    },
+    {
+      "step": "finish",
+      "optionId": "hammered",
+      "label": "Hammered",
+      "file": "public/ringbuilder/options/finish/hammered.webp",
+      "prompt": "Macro product photograph of a hand-hammered dimpled metal ring band surface, single engagement ring element, centered, soft diffused studio lighting from upper left, neutral warm ivory seamless background, shallow depth of field, natural facet reflections only, no artificial sparkle or star glints, photorealistic, 1:1"
+    }
+  ]
+}

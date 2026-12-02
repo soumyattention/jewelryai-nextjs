@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Placeholder render">
+  <rect width="512" height="512" fill="#F7F4EE"/>
+  <g fill="none" stroke="#B99860" stroke-width="2">
+    <circle cx="256" cy="320" r="110"/>
+    <path d="M256 196 l38 38 -38 38 -38 -38z"/>
+    <path d="M218 234 h76M256 158 v38"/>
+  </g>
+  <text x="256" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#8C8578">Sample render</text>
+</svg>
