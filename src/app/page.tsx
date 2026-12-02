@@ -7,8 +7,6 @@ import Portfolio3DCarousel from '@/components/Portfolio3DCarousel';
 import Pricing from '@/components/Pricing';
 import FAQ from '@/components/FAQ';
 import Team from '@/components/Team';
-import USPs from '@/components/USPs';
-import FinalCTA from '@/components/FinalCTA';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
@@ -95,8 +93,6 @@ export default function HomePage() {
       <Pricing />
       <FAQ />
       <Team />
-      <USPs />
-      <FinalCTA />
       <Footer />
     </>
   );

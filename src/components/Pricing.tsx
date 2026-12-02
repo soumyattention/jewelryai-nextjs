@@ -27,8 +27,8 @@ const Pricing = () => {
       price: '$1199',
       features: [
         'Up to 10 Jewelry Articles',
-        '5 Cinematic Jewelry Editorial Video',
-        'AI Editorial Photoshoots as per requirements (upto 30)',
+        '3 Cinematic Jewelry Editorial Videos',
+        'AI Editorial Photoshoots as per requirements (upto 20)',
         'Highest Quality of AI Engine, indistinguishable from reality',
         '<span class="bg-yellow-200 px-1 text-black font-medium">Bring your Reference Model/Pose/Style/Scene/Anything</span>',
         '<span class="bg-yellow-200 px-1 text-black font-medium">Unlimited Requests and Revisions</span>',
@@ -44,13 +44,12 @@ const Pricing = () => {
       price: '$1999',
       features: [
         'Up to 20 Jewelry Articles',
-        '10 Cinematic Jewelry Editorial Video',
-        'AI Editorial Photoshoots as per requirements (upto 60)',
+        '6 Cinematic Jewelry Editorial Videos',
+        'AI Editorial Photoshoots as per requirements (upto 50)',
         'Highest Quality of AI Engine, indistinguishable from reality',
         '<span class="bg-yellow-200 px-1 text-black font-medium">Bring your Reference Model/Pose/Style/Scene/Anything</span>',
         '<span class="bg-yellow-200 px-1 text-black font-medium">Unlimited Requests and Revisions</span>',
-        '21 Days Completion (ongoing one by one)',
-        '<span class="bg-purple-600 text-white px-2 py-0.5 rounded text-xs font-bold uppercase mr-2 tracking-wide align-middle">Professional</span><span class="bg-purple-100 text-purple-900 px-1 font-semibold align-middle">1 Professional Video for Free (Worth $499)</span>'
+        '21 Days Completion (ongoing one by one)'
       ],
       highlighted: false,
       color: 'gold',
@@ -281,20 +280,8 @@ const Pricing = () => {
           </div>
         </div>
 
-        {/* 2. PROFESSIONAL SECTION (Purple) */}
-        <div className="mb-20">
-          <div className="text-center mb-12">
-            <h3 className="text-2xl font-bold text-purple-800 inline-flex items-center gap-2">
-              <span className="bg-purple-100 px-4 py-2 rounded-lg border border-purple-200 shadow-sm">Professional Packages</span>
-            </h3>
-            <p className="text-gray-600 mt-2">Premium content created by founders</p>
-          </div>
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto items-start">
-            {professionalPackages.map((pkg, idx) => (
-              <Card key={idx} pkg={pkg} type="professional" />
-            ))}
-          </div>
-        </div>
+        {/* 2. PROFESSIONAL SECTION - hidden for now. Data lives in `professionalPackages`; re-add a
+            grid rendering <Card pkg={pkg} type="professional" /> to bring it back. */}
 
         {/* 3. BULK SECTION (Red - Collapsible) */}
         <div className="max-w-4xl mx-auto mb-20">

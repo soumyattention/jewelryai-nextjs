@@ -26,12 +26,12 @@ const Team = () => {
     {
       id: 1,
       name: 'Soumya Mahato',
-      role: 'Vibe Coder',
+      role: '4 times AI Film-making Contest Winner',
       image: 'https://ik.imagekit.io/soumya3301/soumya%20dp%20x.PNG?tr=w-1080,h-1080',
       skills: [
-        { name: 'Vibe Coding', color: 'emerald' },
-        { name: 'AI and ML', color: 'blue' },
-        { name: 'Vibe Design', color: 'purple' }
+        { name: 'AI Film-making', color: 'emerald' },
+        { name: 'Motion Graphics', color: 'blue' },
+        { name: 'Blender 3D', color: 'purple' }
       ],
       social: {
         instagram: 'https://www.instagram.com/soumya.attention/',
@@ -40,6 +40,8 @@ const Team = () => {
     },
     {
       id: 2,
+      // Temporarily hidden from the site. Set `hidden: false` (or delete the line) to show her again.
+      hidden: true,
       name: 'Yusra Fawad',
       role: 'Creative Head',
       image: 'https://ik.imagekit.io/soumya3301/yusra%20dp%20new%20copy.png?tr=w-1080,h-1080',
@@ -53,6 +55,8 @@ const Team = () => {
       }
     }
   ];
+
+  const visibleMembers = teamMembers.filter((m) => !(m as { hidden?: boolean }).hidden);
 
   const getSkillColors = (color: string) => {
     const colorMap = {
@@ -139,8 +143,8 @@ const Team = () => {
         </div>
 
         {/* Team Grid */}
-        <div className="grid md:grid-cols-2 gap-8 sm:gap-12 max-w-4xl mx-auto">
-          {teamMembers.map((member) => (
+        <div className={`grid gap-8 sm:gap-12 mx-auto ${visibleMembers.length > 1 ? 'md:grid-cols-2 max-w-4xl' : 'max-w-sm'}`}>
+          {visibleMembers.map((member) => (
             <div
               key={member.id}
               className="group relative"
