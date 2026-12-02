@@ -127,21 +127,21 @@ const LOOKS: HeroCarouselItem[] = [
   {
     id: 'sauer', // vertical
     title: 'SAUER',
-    ...clip('vv8_qqhn94'),
+    ...clip('GUIDANSE_uxcrox'),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['CONCEPT', 'ART'],
   },
   {
     id: 'outdoor-editorial', // landscape
     title: 'Outdoor\nEditorial',
-    ...clip('vv2_wmbbf2'),
+    ...clip('1202_2_phx70m'),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['SLOW MOTION', 'SHOPIFY READY'],
   },
   {
     id: 'ai-creative', // vertical
     title: 'AI\nCreative',
-    ...clip('vv5_l51dgp'),
+    ...clip('fab34_ljm7el'),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['TRUE STONE COLOUR'],
   },
