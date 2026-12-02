@@ -106,8 +106,8 @@ const LOOKS: HeroCarouselItem[] = [
     meta: ['CREATIVITY', 'ART'],
   },
   {
-    id: 'luxury-cinematic-2', // replaces the original vv1_asbg7r clip
-    title: 'Luxury\nCinematic',
+    id: 'product-film', // replaces the original vv1_asbg7r clip
+    title: 'Product\nFilm',
     ...clip('1202_1_i4csad'),
     credit: 'MADE WITH JEWELRY AI.',
     meta: ['REALISM', 'TRUE TO LIFE'],
