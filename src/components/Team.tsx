@@ -41,8 +41,8 @@ const Team = () => {
     },
     {
       id: 2,
-      // Temporarily hidden from the site. Set `hidden: false` (or delete the line) to show her again.
-      hidden: true,
+      // Set `hidden: true` to temporarily remove this card from the site.
+      hidden: false,
       name: 'Yusra Fawad',
       role: 'Creative Head',
       image: 'https://ik.imagekit.io/soumya3301/yusra%20dp%20new%20copy.png?tr=w-1080,h-1080',
